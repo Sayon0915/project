@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NativeHustle2600</title>
+
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: url(Pics/NH.jpg) no-repeat center center fixed;
+      background-size: cover;
+      position: relative;
+    }
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: -1;
+    }
+
+    .header {
+      background-size: cover;
+      color: white;
+      height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+    .header h1 {
+      font-size: 3rem;
+      font-weight: bold;
+    }
+    .header p {
+      font-size: 1.2rem;
+    }
+
+    .product-card img {
+      height: 250px;
+      object-fit: cover;
+    }
+    .product-card .card-body {
+      padding: 1rem;
+    }
+    .product-card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .product-card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+
+    footer {
+      background: #222;
+      color: #aaa;
+      padding: 20px 0;
+    }
+
+    @media (max-width: 576px) {
+      .header h1 {
+        font-size: 2rem;
+      }
+      .header p {
+        font-size: 1rem;
+      }
+      .btn {
+        width: 100%;
+      }
+    }
+
+    h2{
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">NativeHustle2600</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="cart.html">Cart</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="header">
+    <div>
+      <h1>Our T-Shirt Collection</h1>
+      <p>Authentic designs, proudly made in Baguio</p>
+    </div>
+  </section>
+
+  <section class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-4">Men’s Collection</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card product-card">
+            <img src="Pics/ClassicTB.png" class="card-img-top">
+            <div class="card-body">
+              <h5 class="card-title">Classic Graphic Tee</h5>
+              <p class="card-text">₱550</p>
+              <a href="#" class="btn btn-dark">Add to Cart</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card product-card">
+            <img src="Pics/VintageM.png" class="card-img-top">
+            <div class="card-body">
+              <h5 class="card-title">Vintage Monogram</h5>
+              <p class="card-text">₱600</p>
+              <a href="#" class="btn btn-dark">Add to Cart</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card product-card">
+            <img src="Pics/Natives.jpg" class="card-img-top">
+            <div class="card-body">
+              <h5 class="card-title">"Natives"</h5>
+              <p class="card-text">₱500</p>
+              <a href="#" class="btn btn-dark">Add to Cart</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">Women’s Collection</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card product-card">
+          <img src="Pics/IgorotaW.png" class="card-img-top">
+          <div class="card-body">
+            <h5 class="card-title">Igorata White</h5>
+            <p class="card-text">₱550</p>
+            <a href="" class="btn btn-dark">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card product-card">
+          <img src="Pics/IgorotaB.png" class="card-img-top">
+          <div class="card-body">
+            <h5 class="card-title">Igorata Black</h5>
+            <p class="card-text">₱550</p>
+            <a href="" class="btn btn-dark">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <footer>
+    <div class="container text-center">
+      <p>&copy; 2025 NativeHustle2600. All rights reserved.</p>
+      <p>Follow us @: 
+        <a href="https://www.facebook.com/nativehustle2600" class="text-light" target="_blank">Facebook</a>
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>
